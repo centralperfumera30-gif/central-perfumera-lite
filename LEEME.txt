@@ -1,2 +1,4 @@
 Central Perfumera Lite
 Publicar todos los archivos en un mismo sitio estático HTTPS (por ejemplo GitHub Pages). Abrir la URL en Chrome Android y elegir Instalar aplicación o Añadir a pantalla de inicio. La primera visita requiere internet. Después de que se instale el service worker, funciona sin conexión. Los registros se guardan en localStorage del mismo origen y perfil. No hay sincronización ni respaldo automático. Descargar respaldos JSON regularmente y copiarlos a Google Drive manualmente. Restaurar reemplaza los datos actuales. CSV contiene los movimientos del día seleccionado. No sumar categorías como ingresos, pues pueden solaparse. No se ha probado en un dispositivo Android real.
+
+Versión 1.1: pagos con tarjeta mediante Crédito o Débito. Conserva la misma clave de almacenamiento. Los registros anteriores conservan su referencia original hasta que se editen. Actualizar index.html y sw.js en el mismo repositorio y ruta. Crear respaldo antes de actualizar.
